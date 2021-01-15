@@ -6,6 +6,6 @@
 ### 🖊공부한 내용
 
 ### 🌌 삽질기
-
+- [SVG를 못 넣어 슬펐던 사람](https://github.com/pieisland/gagaodog/wiki/SVG%EB%A5%BC-%EB%AA%BB-%EB%84%A3%EC%96%B4-%EC%8A%AC%ED%8E%90%EB%8D%98-%EC%82%AC%EB%9E%8C)
 ### 📔 오늘 한 일
 - [21.01.14](https://github.com/pieisland/gagaodog/wiki/21.01.14-%ED%95%9C-%EC%9D%BC)
