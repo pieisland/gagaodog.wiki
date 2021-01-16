@@ -10,3 +10,4 @@
 - [10개의 SVG를 그려보며](https://github.com/pieisland/gagaodog/wiki/10%EA%B0%9C%EC%9D%98-svg%EB%A5%BC-%EA%B7%B8%EB%A0%A4%EB%B3%B4%EB%A9%B0)
 ### 📔 오늘 한 일
 - [21.01.14](https://github.com/pieisland/gagaodog/wiki/21.01.14-%ED%95%9C-%EC%9D%BC)
+- [21.01.16](https://github.com/pieisland/gagaodog/wiki/21.01.16-%ED%95%9C-%EC%9D%BC)
